@@ -239,6 +239,8 @@ def make(*target):
 
 def show_command(cmd):
     from shlex import quote
+import utils.transport
+import utils.session
     print("\n$", " ".join(map(quote, cmd)))
 
 def maybe_unlink(*paths):
